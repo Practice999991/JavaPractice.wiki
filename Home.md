@@ -3,9 +3,9 @@ Practice Making Packages and Classes
 ---
 - Made the repository, "TrackingPractice," because the repository should be tracking all the changes in Practice
 - Made folders arbitContainer, docuContainer, and commandContainer. They're not in order of importance
-        - arbitContainer should hold code, arbitrarily separated into files as necessary for organization, that will be called elsewhere
-        - docuContainer should hold stuff like the readme
-        - commandContainer should hold everything calling stuff from arbitContainer, ie if arbitContainer is holding blocks of instructions, commandContainer is using the instructions
+>         - arbitContainer should hold code, arbitrarily separated into files as necessary for organization, that will be called elsewhere
+>         - docuContainer should hold stuff like the readme
+>         - commandContainer should hold everything calling stuff from arbitContainer, ie if arbitContainer is holding blocks of instructions, commandContainer is using the instructions
 
 - arbitContainer has 2 files, arbitCode and arbitCode2, just put them in there to type in but didn't end up using arbitCode2
 - created a package "arbitContainer" with class "addends" with variables "first" and "second," when run it should print first + second
