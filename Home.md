@@ -1,4 +1,5 @@
-11/18/22 Research
+Practice Making Packages and Classes
+11/18/22 Research Friday Morning
 ---
 - Made the repository, "TrackingPractice," because the repository should be tracking all the changes in Practice
 - Made folders arbitContainer, docuContainer, and commandContainer. They're not in order of importance
